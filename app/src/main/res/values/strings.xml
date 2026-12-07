@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Studio Camera</string>
+    <string name="service_channel_name">Camera &amp; Streaming Service</string>
+    <string name="service_channel_description">Keeps camera preview, local recording, and Studio Recorder stream active in the background.</string>
+    <string name="notification_title">Studio Camera Active</string>
+    <string name="notification_stop">Stop</string>
+    <string name="nav_dashboard">Camera</string>
+    <string name="nav_connection">Connect</string>
+    <string name="nav_recordings">Recordings</string>
+    <string name="nav_settings">Settings</string>
+</resources>
